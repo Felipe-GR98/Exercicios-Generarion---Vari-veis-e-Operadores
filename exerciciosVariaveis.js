@@ -37,10 +37,10 @@ console.log("\t\t\t\t\t<--------Exercicios 04-------->\n");
 
 let n1,n2,n3,n4,diferenca
 
-n1 = leia.questionFloat("Digite o valor do seu produto1:\n ");
-n2 = leia.questionFloat("Digite o valor do seu produto2:\n ");
-n3 = leia.questionFloat("Digite o valor do seu produto3:\n ");
-n4 = leia.questionFloat("Digite o valor do seu produto4:\n ");
+n1 = leia.questionFloat("Digite o valor do produto1:\n ");
+n2 = leia.questionFloat("Digite o valor do produto2:\n ");
+n3 = leia.questionFloat("Digite o valor do produto3:\n ");
+n4 = leia.questionFloat("Digite o valor do produto4:\n ");
 
 
 diferenca = (n1*n2) - (n3*n4)
