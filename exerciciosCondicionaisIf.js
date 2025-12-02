@@ -22,15 +22,15 @@ if( soma > c){
 
 console.log("\t\t\t\t\t<--------Exercicios 02-------->\n");
 
-let nome, idade,jaDoou
+let nome, idade,jaDoou = true
 
 nome = leia.question("Digite seu Nome: \n")
 idade = leia.questionInt("Digite sua Idade: \n")
-jaDoou = leia.questionInt("Se já doou sangue digite: \n 1 - sim \n 2 - nao\n")
+jaDoou = leia.keyInYNStrict("Se ja doou sangue : ")
 
 if(idade >= 18 && idade < 60){
   console.log(`${nome} está apto(a) para doar sangue!\n`)
-}else if(idade >= 60 && idade < 70 && jaDoou == 1 ){
+}else if(idade >= 60 && idade < 70 && jaDoou){
   console.log(`${nome} está apto(a) para doar sangue!\n`)
 }else{
   console.log(`${nome} não está apto(a) para doar sangue!\n`)
