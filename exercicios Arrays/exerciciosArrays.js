@@ -1,15 +1,15 @@
 const leia = require("readline-sync")
 // O usuario vai informar um nome na lista, e pode parar a hora que quiser.
 // No final, exibir a lista
-// let nomes = [], continuar, i = 0
+let nomes = [], continuar, i = 0
 
-// do{
-//   nomes[i] = leia.question("Digite um nome: ")
-//   i++
-//   continuar = leia.keyInYNStrict("Quer adicionar mais algum nome :")
-// }while(continuar)
+do{
+  nomes[i] = leia.question("Digite um nome: ")
+  i++
+  continuar = leia.keyInYNStrict("Quer adicionar mais algum nome :")
+}while(continuar)
 
-// console.log(nomes)
+console.log(nomes)
 
 
 // Elabore um algoritmo que leia 10 números inteiros e armazene em um vetor. Em seguida, mostre na tela:

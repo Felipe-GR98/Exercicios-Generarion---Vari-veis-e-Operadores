@@ -1,4 +1,5 @@
 const leia = require("readline-sync")
+
 let idade,menorDe21 = 0,maiorDe50 = 0
 
 idade = leia.questionInt("Digite a sua idade: ")
